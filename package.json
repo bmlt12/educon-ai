@@ -1,0 +1,32 @@
+{
+  "name": "whatsapp-student-support-bot",
+  "version": "1.0.0",
+  "description": "A WhatsApp chatbot providing student support through study materials, peer connections, and resource sharing.",
+  "main": "src/bot.ts",
+  "scripts": {
+    "start": "ts-node src/bot.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.17.0",
+    "supabase-js": "^1.28.0",
+    "dotenv": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.4",
+    "ts-node": "^10.4.0",
+    "jest": "^27.0.0",
+    "@types/jest": "^27.0.0",
+    "@types/node": "^16.0.0"
+  },
+  "keywords": [
+    "whatsapp",
+    "chatbot",
+    "student",
+    "support",
+    "education"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
